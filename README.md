@@ -31,6 +31,9 @@ The repository currently contains resources for **9 government and competitive e
 | 8 | **ITID Young Professional** | ITID | [📂 View Resources](ITID_Young_Professional/) |
 | 9 | **RRB Junior Engineer (JE)** | Railway Recruitment Board | [📂 View Resources](Railways_RRB_JE/) |
 
+> [!NOTE]
+> You can also visit gist at: [https://gist.github.com/madhurimarawat/874871eaa41e77aeb87f31cd60a7300e](https://gist.github.com/madhurimarawat/874871eaa41e77aeb87f31cd60a7300e)
+
 ---
 
 ## 🗂️ Folder Structure
