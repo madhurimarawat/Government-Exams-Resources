@@ -2,13 +2,16 @@
 
 A curated collection of resources for various government exams, organized to help with preparation and reference, including **personal handwritten notes, PDFs, previous year papers, and structured study material**.
 
-> [!NOTE]
-> ⭐ **If you find this helpful, consider giving the repo a star! It helps others discover it.**
+> [!TIP]
+> 🌐 **Prefer browsing online?** Explore the [Government Exams Resources Website](https://madhurimarawat.github.io/Government-Exams-Resources/) for an easy way to navigate the available exam preparation resources.
 
 ![Exams](https://img.shields.io/badge/Exams-9-brightgreen)
 ![Notes](https://img.shields.io/badge/Notes-Handwritten-blue)
 ![Content](https://img.shields.io/badge/Content-Curated-orange)
 ![Status](https://img.shields.io/badge/Status-Active-success)
+
+> [!NOTE]
+> ⭐ **If you find this helpful, consider giving the repo a star! It helps others discover it.**
 
 ---
 
